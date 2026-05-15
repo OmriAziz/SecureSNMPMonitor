@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers de configuration IDE
+.idea/
+.vscode/
+
+# Fichiers sensibles (Ne jamais pousser sur GitHub !)
+security.key
+monitor.db
+
+# Fichiers générés (PDFs)
+reports/exports/*.pdf
+
+# Dossiers temporaires
+logs/

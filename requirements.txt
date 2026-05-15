@@ -1,0 +1,10 @@
+pysnmp
+customtkinter
+pythonping
+cryptography
+matplotlib
+reportlab
+networkx
+psutil
+pandas
+pillow
